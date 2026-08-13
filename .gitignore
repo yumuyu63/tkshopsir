@@ -1,0 +1,16 @@
+# The premium service is a separate private repository.
+private-service/
+
+# Local build/test outputs
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
+build/
+node_modules/
+*.zip
+*.sha256
+*.log
+.env
+.DS_Store
+Thumbs.db

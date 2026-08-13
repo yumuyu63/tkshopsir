@@ -1,0 +1,20 @@
+{
+  "name": "sea-selection-studio",
+  "interface": {
+    "displayName": "SEA Selection Studio"
+  },
+  "plugins": [
+    {
+      "name": "sea-tiktok-selection",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sea-tiktok-selection"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    }
+  ]
+}

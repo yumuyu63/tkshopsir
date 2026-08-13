@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sea-tiktok-selection-core": {
+      "type": "http",
+      "url": "https://api.example.invalid/mcp",
+      "bearer_token_env_var": "SEA_SELECTION_LICENSE_TOKEN",
+      "env_http_headers": {
+        "X-Installation-ID": "SEA_SELECTION_INSTALLATION_ID"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "SEA TikTok Shop Selection"
+  short_description: "泰国、越南站选品、利润、日历和视频计划"
+  default_prompt: "Use $run-sea-tiktok-selection to turn my budget, profit, fulfillment, product, and market evidence into an auditable Thailand/Vietnam TikTok Shop selection decision."
+policy:
+  allow_implicit_invocation: true

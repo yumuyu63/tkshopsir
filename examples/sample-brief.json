@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "analysis": {
+    "analysis_date": "2026-08-12",
+    "language": "zh-CN",
+    "base_currency": "CNY",
+    "requested_outputs": ["brief", "economics", "ranking", "calendar", "video_plan", "report"]
+  },
+  "seller_brief": {
+    "markets": ["TH", "VN"],
+    "budget_cny": 2000,
+    "minimum_net_margin": 0.1,
+    "minimum_contribution_cny": null,
+    "fulfillment_modes": ["CROSS_BORDER_DIRECT", "HYBRID"],
+    "known_logistics_cost_cny": 10,
+    "max_delivery_days": 12,
+    "max_weight_kg": 2,
+    "sample_budget_cny": 400,
+    "content_budget_cny": 200,
+    "creator_budget_cny": 300,
+    "ad_budget_cny": 500,
+    "inventory_budget_cny": 600,
+    "preferred_categories": ["textiles", "apparel", "daily essentials"],
+    "excluded_categories": ["liquids", "license-required categories"],
+    "videos_per_week": 24,
+    "creator_resources": "NONE",
+    "supplier_status": "NOT_CONFIRMED"
+  },
+  "candidates": [
+    {"product_id": "ice-sleeve", "product_name": "冰袖", "target_markets": ["TH", "VN"]},
+    {"product_id": "slippers", "product_name": "拖鞋", "target_markets": ["TH", "VN"]}
+  ]
+}

@@ -1,0 +1,25 @@
+name: validate-public-plugin
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate public Plugin
+        run: python scripts/validate_public.py
+      - name: Package test artifact
+        run: python scripts/package_release.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sea-tiktok-selection-plugin
+          path: dist/*

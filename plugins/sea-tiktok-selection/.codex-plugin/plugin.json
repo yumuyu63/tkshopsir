@@ -1,0 +1,29 @@
+{
+  "name": "sea-tiktok-selection",
+  "version": "1.0.0",
+  "description": "Evidence-based TikTok Shop product selection for Thailand and Vietnam with licensed unit economics, scoring, launch calendars, and report controls.",
+  "author": {
+    "name": "SEA Selection Studio"
+  },
+  "repository": "https://github.com/yumuyu63/tkshopsir",
+  "license": "LicenseRef-SEA-Selection-Client-1.0",
+  "keywords": ["tiktok-shop", "thailand", "vietnam", "product-selection", "unit-economics"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SEA TikTok Selection",
+    "shortDescription": "泰国/越南站选品、利润、上品日历与视频计划",
+    "longDescription": "Turn seller constraints and auditable evidence into a licensed Thailand/Vietnam TikTok Shop selection brief, unit-economics scenarios, ranked candidates, launch calendar, content plan, and spreadsheet-ready report bundle.",
+    "developerName": "SEA Selection Studio",
+    "category": "Business",
+    "capabilities": ["Research", "Analyze", "Plan", "Spreadsheet-ready output"],
+    "defaultPrompt": [
+      "根据我的预算、利润和履约条件生成泰国/越南选品任务简报。",
+      "分析这个商品在泰国和越南是否值得测品。",
+      "对这批候选品生成利润、排名、上品日历和视频计划。"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  },
+  "mcpServers": "./.mcp.json"
+}
